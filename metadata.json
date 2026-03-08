@@ -1,0 +1,5 @@
+{
+  "name": "StudyFlow",
+  "description": "A platform for instructors to upload CSV-based question sets and students to practice or test their knowledge with instant or delayed feedback.",
+  "requestFramePermissions": []
+}
